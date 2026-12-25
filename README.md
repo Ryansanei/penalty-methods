@@ -117,7 +117,7 @@ python3 -m unittest discover tests          # Python tests
 
 ## Authors
 
-Sobhan Ebrahimi, Sobhan Eskandari and [Ryan Sanei](https://github.com/Ryansanei), for a course on nonlinear optimization.
+[Sobhan Ebrahimi](https://github.com/Sobhan026), Sobhan Eskandari and [Ryan Sanei](https://github.com/Ryansanei), for a course on nonlinear optimization.
 
 ## Sources
 
