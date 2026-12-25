@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penalty methods, visually</title>
+<meta name="description" content="Interactive demos of penalty methods in constrained optimization, including a drone route around no-fly zones.">
+<meta property="og:title" content="Penalty methods, visually">
+<meta property="og:description" content="Drag the no-fly zones and watch a penalty method plan the route again.">
+<meta property="og:image" content="https://ryansanei.github.io/penalty-methods/assets/preview.png">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="tabs" role="tablist"></div>
+  <nav><a id="code" href="https://github.com/Ryansanei/penalty-methods"></a><button id="lang"></button></nav>
+</header>
+<main>
+  <section class="side">
+    <h1 id="title"></h1>
+    <div>
+      <div id="big"></div>
+      <div id="verdict"></div>
+    </div>
+    <p id="note"></p>
+  </section>
+  <section class="stage"><canvas id="canvas" role="img"></canvas></section>
+</main>
+<footer>
+  <span class="math" id="value"></span>
+  <input type="range" id="slider" min="0" max="1000" step="1">
+  <div id="chips"></div>
+  <button id="play"></button>
+  <button id="alt1" class="alt"></button>
+  <button id="alt2" class="alt"></button>
+</footer>
+<script src="solver.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
